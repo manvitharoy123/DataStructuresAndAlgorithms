@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F0F4F8"
+    tools:context=".ui.reflow.ReflowFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_introduction"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:text="Introduction"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            app:backgroundTint="#78909C"
+            app:cornerRadius="20dp"
+            app:iconGravity="textStart"
+            app:layout_constraintBottom_toTopOf="@+id/btn_algorithms"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_algorithms"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:text="Algorithms"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            app:backgroundTint="#546E7A"
+            app:cornerRadius="20dp"
+            app:iconGravity="textStart"
+            app:layout_constraintBottom_toTopOf="@+id/btn_arrays"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn_introduction" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_arrays"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:text="Arrays"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            app:backgroundTint="#455A64"
+            app:cornerRadius="20dp"
+            app:iconGravity="textStart"
+            app:layout_constraintBottom_toTopOf="@+id/btn_graphs"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn_algorithms" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_graphs"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:text="Graphs"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            app:backgroundTint="#37474F"
+            app:cornerRadius="20dp"
+            app:iconGravity="textStart"
+            app:layout_constraintBottom_toTopOf="@+id/btn_linkedlist"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn_arrays" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_linkedlist"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:text="Linked List"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            app:backgroundTint="#78909C"
+            app:cornerRadius="20dp"
+            app:iconGravity="textStart"
+            app:layout_constraintBottom_toTopOf="@+id/btn_queues"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn_graphs" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_queues"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:text="Queues"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            app:backgroundTint="#546E7A"
+            app:cornerRadius="20dp"
+            app:iconGravity="textStart"
+            app:layout_constraintBottom_toTopOf="@+id/btn_searchingandsorting"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn_linkedlist" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_searchingandsorting"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:text="Searching and Sorting"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            app:backgroundTint="#455A64"
+            app:cornerRadius="20dp"
+            app:iconGravity="textStart"
+            app:layout_constraintBottom_toTopOf="@+id/btn_stacks"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn_queues" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_stacks"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:text="Stacks"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            app:backgroundTint="#37474F"
+            app:cornerRadius="20dp"
+            app:iconGravity="textStart"
+            app:layout_constraintBottom_toTopOf="@+id/btn_trees"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn_searchingandsorting" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_trees"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:text="Trees"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            app:backgroundTint="#263238"
+            app:cornerRadius="20dp"
+            app:iconGravity="textStart"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn_stacks" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

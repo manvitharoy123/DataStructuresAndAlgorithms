@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_reflow">
+
+    <fragment
+        android:id="@+id/nav_reflow"
+        android:name="com.example.learndatastructures.ui.reflow.ReflowFragment"
+        android:label="@string/menu_reflow"
+        tools:layout="@layout/fragment_reflow" >
+        <action
+            android:id="@+id/action_reflowFragment_to_pdfViewerFragment"
+            app:destination="@id/pdfViewerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pdfViewerFragment"
+        android:name="com.example.learndatastructures.ui.pdfviewer.PdfViewerFragment"
+        android:label="PDF Viewer"
+        tools:layout="@layout/fragment_pdf_viewer" />
+
+</navigation>
